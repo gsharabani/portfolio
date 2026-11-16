@@ -316,6 +316,11 @@ footer { margin-top: 96px; }
 .cv-download { padding: 40px 0 0; }
 .btn-dl.btn-sm { padding: 8px 16px; font-size: 14px; gap: 8px; }
 @media print { .cv-download { display: none !important; } }
+
+/* CV intro: a short summary paragraph instead of a one-line headline */
+.cv-intro { font-size: 22px; line-height: 1.4; max-width: 58ch; }
+@media (max-width: 860px) { .cv-intro { font-size: 19px; } }
+@media print { .cv-intro { font-size: 10.5pt; line-height: 1.45; max-width: none; } }
 </style>
 <link rel="stylesheet" href="motion.css">
 <script src="motion.js" defer></script>
@@ -409,10 +414,10 @@ footer { margin-top: 96px; }
       <div class="print-head">
         <p class="ph-name">Gali Sharabani</p>
         <p class="ph-title">Product Design Lead</p>
-        <p class="ph-contact">Israel · g.sharabani@gmail.com · linkedin.com/in/gali-sharabani-26747218</p>
+        <p class="ph-contact">Israel · 054-588-0075 · g.sharabani@gmail.com · linkedin.com/in/gali-sharabani-26747218</p>
       </div>
       <h2 class="section" id="cv-title">CV</h2>
-      <p class="cv-intro">Experienced across startups, enterprise organizations, and consulting environments.</p>
+      <p class="cv-intro">Product designer and design lead with 15+ years of experience, most recently leading design for Healthee’s core decision-support product in digital health. I work hands-on from research and problem framing to shipped UI, across web and native mobile. AI is part of how I design every day, from writing the prompt behind an AI-powered product feature to building code-based demos with Claude. At Designit I co-managed a team of about 20 designers; at Healthee I managed and mentored designers while staying close to the craft.</p>
 
       <div class="cv-row cv-exp">
         <h4>Experience</h4>
@@ -534,7 +539,7 @@ footer { margin-top: 96px; }
 
   <footer>
     <span>Let’s talk</span>
-    <span><a href="mailto:g.sharabani@gmail.com">g.sharabani@gmail.com</a> · <a href="https://www.linkedin.com/in/gali-sharabani-26747218/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span>
+    <span><a href="tel:+972545880075">054-588-0075</a> · <a href="mailto:g.sharabani@gmail.com">g.sharabani@gmail.com</a> · <a href="https://www.linkedin.com/in/gali-sharabani-26747218/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span>
   </footer>
 </div>
 <script>
